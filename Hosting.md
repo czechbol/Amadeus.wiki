@@ -1,13 +1,5 @@
-# DISCLAIMER: 
-This page was stolen from [Rubbergoddess](https://github.com/sinus-x/rubbergoddess).
-I do not understand this stuff well enough and plan to revisit it later
-
-# Hosting
-
-The `resources` folder has the files neccesary for running the bot as a service. The setup is different for Docker and standalone hosting with systemd management, as well as for running without it.
-
 ## Docker
-All you have to do is to execute one `docker-compose` command. 
+All you have to do is to execute one `docker-compose` command in the project directory. 
 
 ```bash
 docker-compose down && docker-compose up --build
