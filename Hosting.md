@@ -10,6 +10,6 @@ docker-compose down && docker-compose up --build
 
 
 ## Standalone
-If none of options below suits you, you can run the bot directly with `nohup`. `resources/amadeus.sh` is a wrapper for this kind of situation.
+If you can't run the bot in a Docker container, you can run it directly with `nohup`. `resources/amadeus.sh` is a wrapper for this kind of situation. It is not recommended to run the bot this way.
 
 Note that this script was once written and has not been tested since.
