@@ -5,9 +5,9 @@
   - [Running the bot][running-the-bot]
   - [Hosting][hosting]
   - [Database][database]
-* [User info][users]
-* [Admin info][admins]
-* [Developer zone][developers]
+* [TODO User info][users]
+* [TODO Admin info][admins]
+* [TODO Developer zone][developers]
 
 [wiki-home]: https://github.com/Czechbol/Amadeus/wiki/
 [bot-setup]: https://github.com/Czechbol/Amadeus/wiki/Bot-setup
