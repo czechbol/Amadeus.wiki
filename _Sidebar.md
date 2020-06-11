@@ -1,6 +1,10 @@
 **[Amadeus][wiki-home]**
 
 * [Bot setup][bot-setup]
+  - [System preparation][system]
+  - [Running the bot][running-the-bot]
+  - [Hosting][hosting]
+  - [Database][database]
 * [User info][users]
 * [Admin info][admins]
 * [Developer zone][developers]
@@ -10,3 +14,8 @@
 [users]: https://github.com/sinus-x/rubbergoddess/wiki/User-info
 [admins]: https://github.com/sinus-x/rubbergoddess/wiki/Admin-info
 [developers]: https://github.com/sinus-x/rubbergoddess/wiki/Developer-zone
+
+[system]: https://github.com/Czechbol/Amadeus/wiki/Preparing-the-system
+[running-the-bot]: https://github.com/Czechbol/Amadeus/wiki/Running-the-bot
+[hosting]: https://github.com/Czechbol/Amadeus/wiki/Hosting
+[database]: https://github.com/Czechbol/Amadeus/wiki/Database
