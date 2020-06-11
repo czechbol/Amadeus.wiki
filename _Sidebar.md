@@ -1,0 +1,12 @@
+**[Amadeus][wiki-home]**
+
+* [Bot setup][bot-setup]
+* [User info][users]
+* [Admin info][admins]
+* [Developer zone][developers]
+
+[wiki-home]: https://github.com/Czechbol/Amadeus/wiki/
+[bot-setup]: https://github.com/Czechbol/Amadeus/wiki/Bot-setup
+[users]: https://github.com/sinus-x/rubbergoddess/wiki/User-info
+[admins]: https://github.com/sinus-x/rubbergoddess/wiki/Admin-info
+[developers]: https://github.com/sinus-x/rubbergoddess/wiki/Developer-zone
