@@ -4,6 +4,8 @@ cd ~
 git clone https://github.com/Czechbol/Amadeus.git
 # OR
 git clone git@github.com:Czechbol/Amadeus.git
+
+cd Amadeus/
 ```
 
 You need to configure the bot in order for it to start. There are two files, that need adjusting: `config.json` and `emotes.py`. Copy their `.default`/`.template` versions and fill all the variables.
