@@ -1,6 +1,6 @@
 The Docker containers are linux boxes, which means that you can open shell inside of them:
 ```bash
-docker exec -it rubbergoddess_db_1 sh
+docker exec -it amadeus_db_1 sh
 ```
 
 To connect to the database, run
