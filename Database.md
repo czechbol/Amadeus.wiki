@@ -27,7 +27,10 @@ You should have at least basic knowledge of SQL before you do this.
 # backup
 docker exec -it amadeus_db_1 pg_dumpall -c -U postgres > "~/backups/dump_`date +%Y-%m-%d"_"%H-%M-%S`.sql"
 # restore
-cat dump.sql | docker exec -it amadeus_db_1 psql -U postgres
+docker-compose down
+docker start amadeus_db_1
+cat dump.sql | docker exec -i amadeus_db_1 psql -U postgres
+docker stop amadeus_db_1
 ```
 
 ### Standalone
